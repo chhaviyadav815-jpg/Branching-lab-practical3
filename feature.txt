@@ -1,2 +1,2 @@
-this is my first change in b-branch 
+this a change from C-branch 
 learning github branching and pull requests 
